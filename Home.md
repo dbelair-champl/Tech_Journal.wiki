@@ -1,6 +1,6 @@
 # Daniel's Tech Journal
 ## Course Journal
-* [[SYS255-02]]
+* [[SYS255-F19]]
 
 ***
 
