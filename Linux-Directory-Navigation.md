@@ -6,4 +6,6 @@
 
 **mkdir** - this command creates a new directory.
 
+**rmdir** - this command removes a specified directory.
+
 **cat filename** - this command displays the text in the specified file.
