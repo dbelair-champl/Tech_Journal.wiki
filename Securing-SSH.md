@@ -1,0 +1,1 @@
+To secure SSH you must modify /etc/ssh/sshd_config using a text editor like nano. one line in the file will say "#PermitRootLogin yes".  To secure SSH you must remove the "#" and change the "yes" to "no".
