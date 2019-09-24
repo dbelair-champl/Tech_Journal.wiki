@@ -10,3 +10,5 @@ root is like a linux version of running things as an admin in windows.
 **ifconfig** is the linux equivalent of ipconfig.
 
 **nmtui** is a program that lets you edit IP configurations.
+
+* [[Linux Permissions]]
