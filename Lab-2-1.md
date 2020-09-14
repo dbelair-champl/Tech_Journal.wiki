@@ -1,3 +1,11 @@
+Cisco Router Navigation Commands:
+> * enable
+> > * Enters priviledged exec mode.
+> * config terminal
+> > * Enters configuration mode.
+> * exit
+> > > * exits current mode.
+
 VLAN Switch Setup Commands:
 > * (config)interface vlan "vlan#"
 > > * brings up interface config mode
