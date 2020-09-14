@@ -9,3 +9,7 @@ Access/Trunk Ports:
 > * Trunk ports allow for multiple VLANs and should be set on ports you will connect multiple switches with using a cross-over cable.
 
 Interface Range Configuration:
+> * (config)interface range FastEthernet 0/x-y
+> > * Sets multiple ports VLAN at one time.
+> * (config-if-range)switchport access vlan x
+> > * Sets the VLAN for ports defined in the previous command.
