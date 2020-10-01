@@ -1,5 +1,5 @@
 DHCP Server Settings:
-> * Services Tab -> DHCP On
+> * Services Tab -> DHCP -> DHCP On
 > > * Enables DHCP on a Server
 > * DHCP Pools are also set up here.
 
