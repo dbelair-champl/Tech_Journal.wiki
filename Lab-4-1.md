@@ -4,6 +4,6 @@ DNS Server Settings:
 > * _"server type"."station number word".com_ eg. dhcp.twelve.com
 > > * A record format for servers.
 
-issues Encountered:
+Issues Encountered:
 > * (config-if)#no shutdown
 > > * Turns on a VLAN (Used on Default (VLAN 1) when it was down and I was trying to set up the Packet Tracer workspace.
