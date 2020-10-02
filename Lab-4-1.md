@@ -5,5 +5,5 @@ DNS Server Settings:
 > > * A record format for servers.
 
 issues Encountered:
-> * (config-if) no shutdown
+> * (config-if)#no shutdown
 > > * Turns on a VLAN (Used on Default (VLAN 1) when it was down and I was trying to set up the Packet Tracer workspace.
