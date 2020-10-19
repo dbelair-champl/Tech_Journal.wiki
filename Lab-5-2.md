@@ -6,3 +6,5 @@ NAT PAT Configuration:
 > > * Creates an access list for what internal ips can use the public ip pool
 > * (config)# ip nat inside source list _list_number_ pool _pool_name_ overload
 > > * Assigns the public ip pool to the private ip access list.
+> * # show ip nat translations
+> > * Shows ip nat table to confirm nat pat is working. Need to ping through the pat router from a private ip in the access list to add pool entries.
