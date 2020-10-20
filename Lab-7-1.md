@@ -5,3 +5,5 @@ OSPF Configuration
 > > * adds directly connected network to ospf on that router.
 > * wildcard mask
 > > * The available ip range on a network. Essentially the inverse of a subnet mask.
+> * #(config) no router ospf _instance number_
+> > * delete specified ospf instance on router.
