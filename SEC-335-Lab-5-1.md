@@ -8,7 +8,17 @@
 > > * checks the status of the database Metasploit is using.
 > * **msf > workspace**
 > > * Brings up a list of all workspaces in the database.
-> * **msf > workspace _workspace name_**
+> * **msf > workspace _workspace_name_**
 > > * Changes to the specified workspace.
-> * **msf > workspace -a _desired workspace name_**
+> * **msf > workspace -a _desired_workspace_name_**
 > > * Creates a new workspace and changes to it.
+> * **msf > search _keyword_**
+> > * Searches for modules with the desired keyword in it.
+> * **msf > info _module_** or **msf > options _module_**
+> > * Brings up variables in the specified module.
+> * **msf > use _module_**
+> > * loads the specified module to allow changing of its variables and running it.
+> * **msf _module_type_(_module_) > set _variable_name_ _setting_**
+> > * changes the value of a variable in the active module.
+> * **msf _module_type_(_module_) > exploit**
+> > * executes the active module.
