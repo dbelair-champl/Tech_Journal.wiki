@@ -24,3 +24,7 @@
 > > * changes the value of a variable in the active module.
 > * **msf _module_type_(_module_) > exploit**
 > > * executes the active module.
+> * **msf _module_type_(_module_) > sessions**
+> > * Lists active sessions.
+> * **msf _module_type_(_module_) > sessions -c '_command_to_execute_in_session_' -i _session_id_**
+> > * executes a command in an active session.
