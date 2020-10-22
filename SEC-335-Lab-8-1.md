@@ -3,4 +3,6 @@
 
 John the Ripper
 > * **sudo john _unshadowed_file_for_cracking_**
-> > * 
+> > * Runs John the Ripper to crack passwords in the unshadowed file.
+> * **sudo john --show _unshadowed_file_for_cracking_**
+> > * Shows cracked passwords. 
