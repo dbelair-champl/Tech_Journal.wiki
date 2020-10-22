@@ -12,6 +12,8 @@
 > > * Changes to the specified workspace.
 > * **msf > workspace -a _desired_workspace_name_**
 > > * Creates a new workspace and changes to it.
+> * **msf > db_nmap _target_ip_**
+> > * Runs and nmap scan on the target and adds the information to the database.
 > * **msf > search _keyword_**
 > > * Searches for modules with the desired keyword in it.
 > * **msf > info _module_** or **msf > options _module_**
