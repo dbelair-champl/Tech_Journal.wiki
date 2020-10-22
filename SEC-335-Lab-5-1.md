@@ -20,6 +20,8 @@
 > > * Brings up variables in the specified module.
 > * **msf > use _module_**
 > > * loads the specified module to allow changing of its variables and running it.
+> * **msf _module_type_(_module_) > back**
+> > * Stops using the active module.
 > * **msf _module_type_(_module_) > set _variable_name_ _setting_**
 > > * changes the value of a variable in the active module.
 > * **msf _module_type_(_module_) > exploit**
