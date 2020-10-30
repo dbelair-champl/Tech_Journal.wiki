@@ -7,4 +7,4 @@ Switches
 > > * Treats all hosts as online, skips host discovery. Useful for finding hosts on a network that are blocking ICMP pings.
 > * -sS
 > > * Runs a TCP SYN discovery on specified ports.
-> * -p_port_number_ or -p_start_of_port_range-end_of_port_range_
+> * -p _port_number_ or -p _start_of_port_range-end_of_port_range_
