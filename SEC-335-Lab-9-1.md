@@ -1,5 +1,5 @@
 PHP
-> * <?php
+> * "<?php"
 > > * opening syntax for php
 > * ?>
 > > * closing syntax for php
