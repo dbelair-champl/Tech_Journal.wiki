@@ -36,7 +36,7 @@
 
 > `vyos# set firewall name "name" rule 10 action accept`
 
-> `vyos# set firewall name "name" rule 10 established enable`
+> `vyos# set firewall name "name" rule 10 state established enable`
 
 > `vyos# commit`
 
