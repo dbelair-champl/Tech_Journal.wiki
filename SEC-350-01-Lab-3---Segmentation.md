@@ -47,4 +47,4 @@
 > `vyos# exit`
 
 ## Windows Server 2019
-Set a hostname, admin account, IP address, and the appropriate Gateway and DNS Addresses on the MGMT Windows Server.
+* Set a hostname, admin account, IP address, and the appropriate Gateway and DNS Addresses on the MGMT Windows Server.
