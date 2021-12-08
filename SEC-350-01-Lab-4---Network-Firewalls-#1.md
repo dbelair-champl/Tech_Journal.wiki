@@ -31,3 +31,15 @@
 > `vyos# save`
 
 > `vyos# exit`
+
+* Create a rule that allows return traffic
+
+> `vyos# set firewall name "name" rule 10 action accept`
+
+> `vyos# set firewall name "name" rule 10 established enable`
+
+> `vyos# commit`
+
+> `vyos# save`
+
+> `vyos# exit`
