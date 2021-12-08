@@ -1,5 +1,3 @@
-# Lab 2 - Logging
-
 ## Authpriv Logging
 * Important syntax for a .conf file for logging.
 
