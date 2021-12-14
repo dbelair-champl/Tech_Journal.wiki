@@ -1,8 +1,8 @@
 ## Certificate Files
-* CA Cert
-* Private Key
-* CSR
-* Client Cert
+* CA Cert -
+* Private Key - 
+* CSR - Certificate Signing Request File.
+* Client Cert -
 
 ## VPN
 
