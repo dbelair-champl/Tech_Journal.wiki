@@ -4,6 +4,16 @@
 * CSR - Certificate Signing Request File.
 * Client Cert -
 
+### Openssl
+* Make new key
+> `openssl req -new -newkey rsa:2048 -nodes -keyout "keyname".key -out "csrname".csr`
+
+* Make new dh file
+> `openssl dhparam -out dh2048.pem 2048`
+
+* Sign a CSR
+> `openssl ca -in "name of other box".csr -out "name of other box".cert`
+
 ## VPN
 
 ### VYOS
