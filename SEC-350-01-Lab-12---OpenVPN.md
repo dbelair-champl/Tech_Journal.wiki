@@ -1,8 +1,8 @@
 ## Certificate Files
-* CA Cert -
-* Private Key - 
+* CA Cert - The certificate.
+* Private Key - Key for the client box.
 * CSR - Certificate Signing Request File.
-* Client Cert -
+* Client Cert - Certificate for the client box.
 
 ### Openssl
 * Make new key
